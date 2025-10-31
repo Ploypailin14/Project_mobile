@@ -1,0 +1,50 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Project_Mobile_App/.dart_tool"
+		},
+		{
+			"path": "../Project_Mobile_App/.vscode"
+		},
+		{
+			"path": "../Project_Mobile_App/android"
+		},
+		{
+			"path": "../Project_Mobile_App/assets"
+		},
+		{
+			"path": "../Project_Mobile_App/backend"
+		},
+		{
+			"path": "../Project_Mobile_App/build"
+		},
+		{
+			"path": "../Project_Mobile_App/ios"
+		},
+		{
+			"path": "../Project_Mobile_App/lib"
+		},
+		{
+			"path": "../Project_Mobile_App/linux"
+		},
+		{
+			"path": "../Project_Mobile_App/macos"
+		},
+		{
+			"path": "../Project_Mobile_App/node_modules"
+		},
+		{
+			"path": "../Project_Mobile_App/test"
+		},
+		{
+			"path": "../Project_Mobile_App/web"
+		},
+		{
+			"path": "../Project_Mobile_App/windows"
+		}
+	],
+	"settings": {}
+}
